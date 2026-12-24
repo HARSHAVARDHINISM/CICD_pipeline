@@ -1,4 +1,7 @@
-FROM jenkins/jenkins:lts
-USER root
-COPY --from=docker:cli /usr/local/bin/docker /usr/local/bin/docker
-COPY --from=docker:cli /usr/local/libexec/docker/cli-plugins /usr/local/libexec/docker/cli-plugins
+FROM httpd:2.4 AS base
+
+COPY index.html /usr/local/apache2/htdocs/
+
+EXPOSE 80
+
+CMD ["httpd-foreground"]
