@@ -2,7 +2,7 @@ replicaCount: 2
 
 image:
   repository: smharsha13/mywebapp
-  tag: "${BUILD_NUMBER}"
+  tag: "2"
   pullPolicy: IfNotPresent
 
 service:
