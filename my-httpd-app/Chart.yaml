@@ -1,0 +1,6 @@
+apiVersion: v2
+name: my-httpd-app
+description: Helm chart for my Apache HTTPD application
+type: application
+version: 0.1.0
+appVersion: "1.0"
