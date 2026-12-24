@@ -1,0 +1,10 @@
+replicaCount: 2
+
+image:
+  repository: smharsha13/mywebapp
+  tag: "${BUILD_NUMBER}"
+  pullPolicy: IfNotPresent
+
+service:
+  type: ClusterIP
+  port: 80
